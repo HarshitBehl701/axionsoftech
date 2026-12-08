@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insights — Search, Creative, Strategy &amp; Growth Field Notes | Axion Softech</title>
+  <meta name="description" content="Field notes from the Axion Softech studio: AI search visibility, creative that compounds, 90-day growth sprints, measurement, landing pages and retention.">
+  <link rel="canonical" href="https://axionsoftech.com/insights.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f3efe6" id="themeColor">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Axion Softech">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Axion Softech">
+  <meta property="og:title" content="Insights — Axion Softech">
+  <meta property="og:description" content="Essays, teardowns and working notes from the people doing the work. No gated PDFs.">
+  <meta property="og:url" content="https://axionsoftech.com/insights.html">
+  <meta property="og:image" content="https://axionsoftech.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Insights — Axion Softech">
+  <meta name="twitter:description" content="Thinking you can use on Monday.">
+  <meta name="twitter:image" content="https://axionsoftech.com/assets/og.png">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add("js");
+      try {
+        var saved = localStorage.getItem("axion-theme");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        d.setAttribute("data-theme", theme);
+        if (sessionStorage.getItem("axion-visited") === "1") d.classList.add("preload-skip");
+      } catch (error) {
+        d.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <noscript>
+    <style>
+      .preloader { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+      [data-category][hidden] { display: block !important; }
+    </style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Axion Softech Field Notes",
+    "url": "https://axionsoftech.com/insights.html",
+    "description": "Essays, teardowns and working notes on search, creative, strategy, data, web and lifecycle marketing.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Axion Softech",
+      "url": "https://axionsoftech.com/"
+    },
+    "blogPost": [
+      { "@type": "BlogPosting", "headline": "The answer engine is the new homepage", "url": "https://axionsoftech.com/insights/ai-search-visibility.html" },
+      { "@type": "BlogPosting", "headline": "Creative that compounds, not just converts", "url": "https://axionsoftech.com/insights/creative-that-compounds.html" },
+      { "@type": "BlogPosting", "headline": "The 90-day growth sprint, unedited", "url": "https://axionsoftech.com/insights/90-day-growth-sprint.html" },
+      { "@type": "BlogPosting", "headline": "Measure what moves the business", "url": "https://axionsoftech.com/insights/measurement-that-matters.html" },
+      { "@type": "BlogPosting", "headline": "Landing pages that earn the click", "url": "https://axionsoftech.com/insights/landing-pages-that-convert.html" },
+      { "@type": "BlogPosting", "headline": "Retention is the real growth channel", "url": "https://axionsoftech.com/insights/retention-is-the-real-growth-channel.html" }
+    ]
+  }
+  </script>
+</head>
+<body class="insights-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__brand">AXION<span>.</span><em>Softech</em></div>
+      <div class="preloader__meta"><span>Attention, engineered.</span><span class="preloader__count">00</span></div>
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="cursor-ring" aria-hidden="true"><span></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <!-- LOGO SWAP: replace with <img class="brand-logo" src="assets/logo.svg" alt="Axion Softech"> when ready. -->
+      <a class="brand" href="index.html" aria-label="Axion Softech — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none">
+            <rect width="44" height="44" rx="12" fill="var(--accent)"></rect>
+            <path d="M11.5 32 22 10.8 32.5 32" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M17.1 25.9h9.8" stroke="var(--on-accent)" stroke-width="3.4" stroke-linecap="round"></path>
+            <circle cx="33.5" cy="10.5" r="3.1" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">Axion <small>Softech</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="packages.html">Packages</a>
+        <a href="index.html#work">Work</a>
+        <a href="insights.html" aria-current="page">Insights</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"></path></svg>
+        </button>
+        <a class="btn btn--sm" href="contact.html"><span>Start a project</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></a>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__art" aria-hidden="true"><i></i></div>
+      <div class="shell">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Insights</span>
+        </nav>
+        <div class="page-hero__grid">
+          <div>
+            <p class="section-label">Field notes</p>
+            <h1 id="page-title">Thinking you can use on Monday.</h1>
+          </div>
+          <div class="page-hero__side">
+            <p class="lead">Essays, teardowns and working notes from the people doing the work. No gated PDFs, no recycled hot takes, no “10x” promises.</p>
+            <a class="btn" href="#notes" data-magnetic="7">
+              <span>Browse the notes</span>
+              <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></span>
+            </a>
+            <div class="page-hero__meta"><span>6 field notes</span><span>New every fortnight</span><span>Always free</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="notes" aria-labelledby="notes-title">
+      <div class="shell">
+        <div class="filter-bar">
+          <div class="blog-filters" role="group" aria-label="Filter field notes">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All notes</button>
+            <button class="filter-btn" type="button" data-filter="search" aria-pressed="false">Search &amp; AI</button>
+            <button class="filter-btn" type="button" data-filter="creative" aria-pressed="false">Creative</button>
+            <button class="filter-btn" type="button" data-filter="strategy" aria-pressed="false">Strategy</button>
+            <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data</button>
+            <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="filter-btn" type="button" data-filter="lifecycle" aria-pressed="false">Lifecycle</button>
+          </div>
+          <p class="blog-count" data-post-count>6 field notes</p>
+        </div>
+        <h2 class="sr-only" id="notes-title">All field notes</h2>
+
+        <div class="post-grid post-grid--index">
+          <a class="post-card post-card--featured" href="insights/ai-search-visibility.html" data-category="search" data-reveal>
+            <div class="post-cover cover--search">
+              <div class="cover__inner">
+                <span class="cover__label">Search &amp; AI</span>
+                <span class="cover__symbol" aria-hidden="true">Aa</span>
+                <span class="cover__foot"><span>Field note 001</span><span>7 min</span></span>
+              </div>
+            </div>
+            <div class="post-card__body">
+              <div class="post-meta"><span>Featured</span><span>Search &amp; AI</span><span>Feb 2026</span><span>7 min read</span></div>
+              <h3>The answer engine is the new homepage.</h3>
+              <p class="post-card__excerpt">Your buyer now asks an AI for a shortlist before they ever click. Here's how to become the brand it quotes — and why a better blog post is no longer enough.</p>
+              <span class="post-card__cta">Read the field note
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="post-card" href="insights/creative-that-compounds.html" data-category="creative" data-reveal>
+            <div class="post-cover cover--creative">
+              <div class="cover__inner">
+                <span class="cover__label">Creative</span>
+                <span class="cover__symbol" aria-hidden="true">C</span>
+                <span class="cover__foot"><span>Field note 002</span><span>6 min</span></span>
+              </div>
+            </div>
+            <div class="post-card__body">
+              <div class="post-meta"><span>Creative</span><span>Jan 2026</span><span>6 min read</span></div>
+              <h3>Creative that compounds, not just converts.</h3>
+              <p class="post-card__excerpt">A practical system for making ads that build memory, not just harvest demand you already paid for.</p>
+              <span class="post-card__cta">Read the field note
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="post-card" href="insights/90-day-growth-sprint.html" data-category="strategy" data-reveal style="--delay:100ms">
+            <div class="post-cover cover--strategy">
+              <div class="cover__inner">
+                <span class="cover__label">Strategy</span>
+                <span class="cover__symbol" aria-hidden="true">90</span>
+                <span class="cover__foot"><span>Field note 003</span><span>8 min</span></span>
+              </div>
+            </div>
+            <div class="post-card__body">
+              <div class="post-meta"><span>Strategy</span><span>Jan 2026</span><span>8 min read</span></div>
+              <h3>The 90-day growth sprint, unedited.</h3>
+              <p class="post-card__excerpt">What actually happens in the first twelve weeks — including the fortnight where the data tells you you're wrong.</p>
+              <span class="post-card__cta">Read the field note
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="post-card" href="insights/measurement-that-matters.html" data-category="data" data-reveal>
+            <div class="post-cover cover--data">
+              <div class="cover__inner">
+                <span class="cover__label">Data</span>
+                <div class="cover__bars" aria-hidden="true">
+                  <span style="--h: 34%"></span><span style="--h: 52%"></span><span style="--h: 44%"></span><span style="--h: 71%"></span><span style="--h: 62%"></span><span style="--h: 88%"></span><span style="--h: 100%"></span>
+                </div>
+                <span class="cover__foot"><span>Field note 004</span><span>5 min</span></span>
+              </div>
+            </div>
+            <div class="post-card__body">
+              <div class="post-meta"><span>Data</span><span>Dec 2025</span><span>5 min read</span></div>
+              <h3>Measure what moves the business.</h3>
+              <p class="post-card__excerpt">Attribution is a hypothesis, not a receipt. A simpler scoreboard for teams tired of dashboards that disagree.</p>
+              <span class="post-card__cta">Read the field note
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="post-card" href="insights/landing-pages-that-convert.html" data-category="web" data-reveal style="--delay:100ms">
+            <div class="post-cover cover--web">
+              <div class="cover__inner">
+                <span class="cover__label">Web</span>
+                <div class="cover__browser" aria-hidden="true">
+                  <span>Less <br>friction. <br>More yes.</span>
+                  <i></i>
+                </div>
+                <span class="cover__foot"><span>Field note 005</span><span>6 min</span></span>
+              </div>
+            </div>
+            <div class="post-card__body">
+              <div class="post-meta"><span>Web</span><span>Dec 2025</span><span>6 min read</span></div>
+              <h3>Landing pages that earn the click.</h3>
+              <p class="post-card__excerpt">Most pages lose the sale in the first eight seconds. Five fixes you can ship this week without a redesign.</p>
+              <span class="post-card__cta">Read the field note
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="post-card" href="insights/retention-is-the-real-growth-channel.html" data-category="lifecycle" data-reveal style="--delay:200ms">
+            <div class="post-cover cover--lifecycle">
+              <div class="cover__inner">
+                <span class="cover__label">Lifecycle</span>
+                <span class="cover__symbol" aria-hidden="true">∞</span>
+                <span class="cover__foot"><span>Field note 006</span><span>7 min</span></span>
+              </div>
+            </div>
+            <div class="post-card__body">
+              <div class="post-meta"><span>Lifecycle</span><span>Nov 2025</span><span>7 min read</span></div>
+              <h3>Retention is the real growth channel.</h3>
+              <p class="post-card__excerpt">Acquisition gets the applause. The second purchase pays for the company. Where lifecycle marketing actually starts.</p>
+              <span class="post-card__cta">Read the field note
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="memo-band" aria-labelledby="memo-title">
+      <div class="shell">
+        <div>
+          <h2 id="memo-title">The memo, minus the noise.</h2>
+          <p>One useful idea every other Friday. No newsletter funnels, no 14-part “secret” sequence.</p>
+        </div>
+        <a class="btn btn--light" href="mailto:hello@axionsoftech.com?subject=Subscribe%20me%20to%20the%20Axion%20field%20notes&body=Hi%20Axion%2C%0A%0APlease%20add%20me%20to%20the%20field%20notes%20list.%0A%0AName%3A%0ACompany%3A">
+          <span>Get the field notes</span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="cta-field" aria-labelledby="cta-title">
+      <div class="shell">
+        <p class="cta-kicker">Beyond the note</p>
+        <h2 id="cta-title">Want this thinking applied to your funnel?</h2>
+        <div class="cta-actions">
+          <a class="btn btn--dark" href="contact.html" data-magnetic="7">
+            <span>Start a conversation</span>
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+          </a>
+          <a class="cta-mail" href="mailto:hello@axionsoftech.com">hello@axionsoftech.com</a>
+        </div>
+        <div class="cta-marquee" aria-hidden="true">
+          <div class="cta-marquee__track"><span>Attention <i></i> Revenue <i></i> Attention <i></i> Revenue <i></i></span></div>
+          <div class="cta-marquee__track"><span>Attention <i></i> Revenue <i></i> Attention <i></i> Revenue <i></i></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-upper">
+        <div>
+          <p class="footer-statement">Built for brands that want <span>more than noise.</span></p>
+          <a class="footer-email" href="mailto:hello@axionsoftech.com">hello@axionsoftech.com</a>
+          <p class="footer-note">India / worldwide · Mon–Fri, 10:00–19:00 IST</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="packages.html">Packages</a></li>
+              <li><a href="index.html#work">Selected work</a></li>
+              <li><a href="insights.html">Field notes</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Connect</h3>
+            <ul>
+              <li><a href="#" data-placeholder-link>LinkedIn ↗</a></li>
+              <li><a href="#" data-placeholder-link>Instagram ↗</a></li>
+              <li><a href="#" data-placeholder-link>X / Twitter ↗</a></li>
+              <li><a href="#" data-placeholder-link>WhatsApp ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-mark">
+        <a class="footer-mark__word" href="index.html" aria-label="Axion Softech — home">AXION<span>.</span></a>
+        <div class="footer-mark__aside"><span>Digital marketing studio</span><span>Attention, engineered.</span></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Axion Softech. All rights reserved.</p>
+        <div class="footer-bottom__links">
+          <a href="services.html">Services</a>
+          <a href="packages.html">Packages</a>
+          <a href="contact.html">Start a project</a>
+          <a class="to-top" href="#main" data-to-top>Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"></path></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="dock" aria-label="Mobile">
+    <a class="dock__item" href="index.html" data-dock="home"><span class="dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"></path><path d="M9.5 21v-6h5v6"></path></svg></span>Home</a>
+    <a class="dock__item" href="services.html" data-dock="services"><span class="dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2.2 5-4.8 2 2.2-5 4.8-2Z"></path></svg></span>Services</a>
+    <a class="dock__item" href="packages.html" data-dock="packages"><span class="dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"></path><path d="m4 7.5 8 4.5 8-4.5M12 12v9"></path></svg></span>Packages</a>
+    <a class="dock__item" href="insights.html" data-dock="insights"><span class="dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11l3 3v13H5V4Z"></path><path d="M8 9h8M8 13h8M8 17h5"></path></svg></span>Insights</a>
+    <a class="dock__item" href="contact.html" data-dock="contact"><span class="dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="m4 7 8 6 8-6"></path></svg></span>Contact</a>
+  </nav>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

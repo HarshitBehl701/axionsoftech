@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 512px; height: 512px; overflow: hidden; }
+  body {
+    display: grid;
+    place-items: center;
+    background: #f3efe6;
+    font-family: Arial, sans-serif;
+  }
+  .icon {
+    position: relative;
+    width: 512px;
+    height: 512px;
+    border-radius: 0;
+    background: #ff4d00;
+    display: grid;
+    place-items: center;
+  }
+  .icon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 78% 20%, rgba(243,239,230,.22) 0, transparent 34%),
+      radial-gradient(circle at 18% 88%, rgba(41,64,255,.28) 0, transparent 42%);
+  }
+  svg { position: relative; width: 360px; height: 360px; }
+</style>
+</head>
+<body>
+  <div class="icon">
+    <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+      <path d="M7 35 22 7l15 28" fill="none" stroke="#160b05" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14 27h16" fill="none" stroke="#160b05" stroke-width="3.6" stroke-linecap="round"/>
+      <circle cx="35" cy="8" r="4.2" fill="#f3efe6" stroke="#ff4d00" stroke-width="1.6"/>
+    </svg>
+  </div>
+</body>
+</html>

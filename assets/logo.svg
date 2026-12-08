@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-label="Axion Softech">
+  <rect width="150" height="150" rx="34" fill="#ff4d00"/>
+  <path d="M40 108 75 40l35 68" fill="none" stroke="#160b05" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 86h34" fill="none" stroke="#160b05" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="114" cy="38" r="10" fill="#f3efe6" stroke="#ff4d00" stroke-width="4"/>
+  <text x="178" y="84" fill="#12110e" font-family="Bricolage Grotesque, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-3">Axion</text>
+  <text x="180" y="114" fill="#716d63" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="5">SOFTECH</text>
+</svg>

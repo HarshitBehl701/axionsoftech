@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: "Bricolage";
+    src: url("fonts/bricolage.woff2") format("woff2");
+    font-weight: 200 800;
+    font-display: block;
+  }
+  @font-face {
+    font-family: "Manrope";
+    src: url("fonts/manrope.woff2") format("woff2");
+    font-weight: 200 800;
+    font-display: block;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    background: #f3efe6;
+    color: #12110e;
+    font-family: "Manrope", sans-serif;
+  }
+  .grain {
+    position: absolute;
+    inset: 0;
+    opacity: 0.22;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+    pointer-events: none;
+  }
+  .orb {
+    position: absolute;
+    top: -190px;
+    right: -170px;
+    width: 620px;
+    height: 620px;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 33% 25%, #ffb289 0, transparent 29%),
+      radial-gradient(circle at 68% 74%, #2b47ff 0, transparent 48%),
+      conic-gradient(from 210deg at 48% 52%, #ff4d00, #190d08 30%, #ffb289 52%, #2940ff 68%, #ff4d00 100%);
+    box-shadow: 0 0 0 1px rgba(18,17,14,.22), 0 60px 100px -20px rgba(255,77,0,.5);
+  }
+  .orbit {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(243,239,230,.5);
+    border-radius: 50%;
+    transform: rotate(-18deg);
+  }
+  .orbit::before {
+    content: "";
+    position: absolute;
+    inset: 60px;
+    border: 1px solid rgba(243,239,230,.35);
+    border-radius: 50%;
+  }
+  .brand {
+    position: absolute;
+    top: 48px;
+    left: 64px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .brand svg { width: 48px; height: 48px; }
+  .brand strong {
+    display: block;
+    font-family: "Bricolage", sans-serif;
+    font-size: 27px;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+  }
+  .brand small {
+    display: block;
+    margin-top: 4px;
+    color: #716d63;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+  .kicker {
+    position: absolute;
+    top: 182px;
+    left: 64px;
+    color: #c73c00;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+  .kicker::before {
+    content: "";
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    margin-right: 10px;
+    border-radius: 50%;
+    background: #ff4d00;
+    vertical-align: 1px;
+  }
+  h1 {
+    position: absolute;
+    top: 212px;
+    left: 58px;
+    width: 760px;
+    font-family: "Bricolage", sans-serif;
+    font-size: 126px;
+    font-weight: 700;
+    line-height: 0.79;
+    letter-spacing: -0.065em;
+  }
+  h1 em {
+    font-style: normal;
+    color: #ff4d00;
+  }
+  .into {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 74px;
+    color: #c8c2b6;
+    font-size: 62px;
+    font-weight: 300;
+    letter-spacing: -0.03em;
+  }
+  .into i {
+    display: block;
+    width: 190px;
+    height: 1px;
+    background: #12110e;
+    opacity: .24;
+  }
+  .foot {
+    position: absolute;
+    right: 64px;
+    bottom: 44px;
+    left: 64px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-top: 22px;
+    border-top: 1px solid rgba(18,17,14,.18);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .01em;
+  }
+  .foot span:last-child { color: #716d63; }
+</style>
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="orb"></div>
+  <div class="orbit"></div>
+  <div class="brand">
+    <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg"><rect width="44" height="44" rx="12" fill="#ff4d00"/><path d="M11.5 32 22 10.8 32.5 32" fill="none" stroke="#160b05" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.1 25.9h9.8" fill="none" stroke="#160b05" stroke-width="3.4" stroke-linecap="round"/><circle cx="33.5" cy="10.5" r="3.1" fill="#f3efe6" stroke="#ff4d00" stroke-width="1.4"/></svg>
+    <div><strong>Axion</strong><small>Softech</small></div>
+  </div>
+  <p class="kicker">Digital marketing studio</p>
+  <h1>ATTENTION<div class="into"><i></i>into</div><em>REVENUE.</em></h1>
+  <div class="foot">
+    <span>axionsoftech.com</span>
+    <span>Search &amp; AI · Media · Social · Brand · Web · CRM</span>
+  </div>
+</body>
+</html>
